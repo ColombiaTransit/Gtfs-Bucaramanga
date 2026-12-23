@@ -1,0 +1,13 @@
+route_id,agency_id,short_name,name,color
+P1,metrolinea,P1,Cumbre - Quebradaseca,1565C0
+P2,metrolinea,P2,Cumbre - UIS,2E7D32
+P3,metrolinea,P3,Bucarica - UIS,C62828
+P8,metrolinea,P8,Tejaditos - UIS,6A1B9A
+P10,metrolinea,P10,El Carmen - UIS,EF6C00
+P14,metrolinea,P14,Altamira - UIS,00838F
+P16N,metrolinea,P16N,Nueva Colombia - UIS,283593
+P16S,metrolinea,P16S,Zafiro - UIS,AD1457
+P18,metrolinea,P18,Provenza Oriental - Terrazas,558B2F
+P19,metrolinea,P19,Café Madrid - Palomitas,4E342E
+RD27,metrolinea,RD27-15,Portal del Valle - UIS,D81B60
+AN3,metrolinea,AN3,Bosconia - Portal Norte,00695C

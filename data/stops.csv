@@ -1,0 +1,503 @@
+stop_id,stop_name,lat,lon,source
+150779,Tejaditos,6.971958,-73.061060,sitme
+150780,Comuneros,6.972162,-73.059729,sitme
+150781,Aires de Belén,6.972588,-73.057575,sitme
+150782,Urbanización Miraflores Avenida 173W,6.973914,-73.055639,sitme
+150783,Calle 173W Barro Blanco,6.974549,-73.055029,sitme
+150784,Carrera 17 Puente del Portal del Valle,6.975376,-73.053814,sitme
+150785,Calle 172W Villa Marcela,6.976527,-73.053156,sitme
+150786,Carrera 171W Hoyo Grande,6.977475,-73.051633,sitme
+150787,Carrera 4 con Calle 16,6.978983,-73.050654,sitme
+150788,Calle 15 con Carrera 4,6.980470,-73.050832,sitme
+150789,Calle 15 con Carrera 6,6.981136,-73.049173,sitme
+150790,Carrera 7 con Calle 14,6.982237,-73.048636,sitme
+150791,Carrera 7 con Calle 12,6.983780,-73.049307,sitme
+150792,Carrera 7 con Calle 10,6.985071,-73.049866,sitme
+150793,Calle 10 con Carrera 8,6.986020,-73.048621,sitme
+150794,Carrera 9 con Calle 7,6.987987,-73.049177,sitme
+150797,San Francisco,6.995913,-73.049172,sitme
+150798,San Carlos,6.998716,-73.052173,sitme
+150800,Centro Comercial Ecocentro,7.003069,-73.054756,sitme
+150801,ICP,7.006200,-73.055717,sitme
+150802,Puente Peatonal Españolita,7.016927,-73.057416,sitme
+150803,Puente Peatonal Campo Alegre,7.023963,-73.063265,sitme
+150804,Vivero Platacero,7.026717,-73.066263,sitme
+150805,Puente Peatonal Palmichal,7.038450,-73.073787,sitme
+150806,Puente Peatonal Menzuly,7.043815,-73.077520,sitme
+150807,Puente Peatonal la Estancia,7.049945,-73.080961,sitme
+150808,Mac Pollo,7.056658,-73.083408,sitme
+150809,EDS Aranzoque,7.058179,-73.087441,sitme
+150810,Papi Quiero Piña,7.062052,-73.092774,sitme
+150811,Universidad Santo Tomás,7.064023,-73.095539,sitme
+150812,Puente Peatonal Lagos,7.066839,-73.099528,sitme
+150813,Panamericano Cañaveral Paralela,7.070641,-73.104529,sitme
+150814,Puente Peatonal Molinos,7.075215,-73.107957,sitme
+150815,Puente Peatonal Hormigueros,7.078804,-73.107875,sitme
+150816,Puente Peatonal Payador,7.084471,-73.107654,sitme
+150817,Estación de Transferencia Provenza Oriental,7.091170,-73.108950,sitme
+150818,Miradores de San Lorenzo,7.094410,-73.109038,sitme
+150819,Glorieta Cacique,7.097910,-73.108383,sitme
+150820,Centro Comercial Cacique,7.098875,-73.108061,sitme
+150821,Colegio la Merced,7.107770,-73.109449,sitme
+150822,Clínica Bucaramanga,7.110911,-73.109997,sitme
+150823,Gratamira,7.115514,-73.110817,sitme
+150824,Parque San Pío,7.118504,-73.111327,sitme
+150825,Carrera 33 con Calle 42,7.120216,-73.111655,sitme
+150826,Carrera 33 con Calle 38,7.122376,-73.112023,sitme
+150827,Carrera 33 con Calle 34,7.125085,-73.112523,sitme
+150828,Plaza Guarín,7.126396,-73.112770,sitme
+150829,Universidad Cooperativa (UCC),7.129070,-73.113926,sitme
+150830,Carrera 32 con Calle 19,7.131290,-73.114859,sitme
+150831,Carrera 32 con Calle 14,7.133565,-73.115316,sitme
+150832,Velódromo,7.134520,-73.116025,sitme
+150833,Estadio Américo Montanini,7.135568,-73.117900,sitme
+150834,Calle 9 con Carrera 23,7.138013,-73.124276,sitme
+150835,Iglesia Cristo Rey,7.136436,-73.128669,sitme
+150836,Calle 11 con Carrera 18,7.135626,-73.128128,sitme
+150837,Calle 11 con Carrera 20,7.135966,-73.126263,sitme
+150838,Calle 11 con Carrera 23,7.136440,-73.123753,sitme
+150839,Transferencia Parque Estación UIS,7.137053,-73.122194,sitme
+150840,Calle 11 con Carrera 28,7.137103,-73.118977,sitme
+150842,Velódromo,7.134426,-73.115839,sitme
+150843,Calle 14 con Carrera 32C,7.134332,-73.113610,sitme
+150844,Quinta Brigada,7.133151,-73.112673,sitme
+150845,Quinta Brigada,7.131618,-73.112760,sitme
+150846,Centro Comercial Megamall,7.129737,-73.112509,sitme
+150847,Plaza Guarín,7.127209,-73.112097,sitme
+150848,Carrera 33 con Calle 35 Viejo Chiflas,7.124398,-73.112469,sitme
+150849,Carrera 33 con Calle 37,7.122719,-73.112181,sitme
+150851,Carrera 33 con Calle 45,7.118121,-73.111369,sitme
+150852,Carrera 33 con Calle 47,7.117090,-73.111183,sitme
+150853,Carrera 33 con Calle 49 Club Unión,7.114838,-73.110786,sitme
+150854,Clínica Bucaramanga,7.111135,-73.110143,sitme
+150855,Carrera 33 con Calle 58,7.108903,-73.109748,sitme
+150856,Colegio la Merced,7.106841,-73.109401,sitme
+150858,Carrera 24 con Calle 80,7.094824,-73.111257,sitme
+150859,Calle 83 con Carrera 23,7.093294,-73.111975,sitme
+150860,Calle 89 con Carrera 21,7.091556,-73.114988,sitme
+150861,Calle 89 con Carrera 23,7.090880,-73.113298,sitme
+150862,Calle 89 con Carrera 25,7.090159,-73.111490,sitme
+150863,Estación de Transferencia Provenza Occidental,7.090300,-73.109718,sitme
+150864,Puente Peatonal Payador,7.084350,-73.108057,sitme
+150865,Puente Peatonal Hormigueros,7.078316,-73.108322,sitme
+150866,Puente Peatonal Molinos,7.074398,-73.108405,sitme
+150867,Cañaveral Paralela,7.070779,-73.105361,sitme
+150868,Estación Panamericano,7.069357,-73.103774,sitme
+150869,Puente Peatonal Lagos,7.066618,-73.099725,sitme
+150871,Papi Quiero Piña,7.061011,-73.091810,sitme
+150872,EDS el Tigger,7.058032,-73.087465,sitme
+150874,Puente Peatonal la Estancia,7.049546,-73.080814,sitme
+150875,Puente Peatonal Menzuly,7.043602,-73.077648,sitme
+150876,Puente Peatonal Palmichal,7.038344,-73.073995,sitme
+150878,Campo Alegre,7.023802,-73.063392,sitme
+150879,Puente Peatonal Españolita,7.017233,-73.057663,sitme
+150880,Portal de Piedecuesta,7.002237,-73.055081,sitme
+150881,Centro Comercial De La Cuesta,7.001009,-73.054214,sitme
+150882,Carrera 16 Paseo Galicia,6.997834,-73.052968,sitme
+150883,Diagonal 6 con Carrera 8,6.994974,-73.052412,sitme
+150884,Carrera 8 con Calle 2,6.992310,-73.051860,sitme
+150885,Carrera 8 con Calle 3,6.990669,-73.051268,sitme
+150886,Carrera 8 con Calle 5,6.989269,-73.050610,sitme
+150887,Carrera 8 con Calle 7,6.987799,-73.050080,sitme
+150888,Carrera 8 con Calle 9,6.986351,-73.049415,sitme
+150889,Carrera 8 con Calle 10,6.985398,-73.049018,sitme
+150890,Carrera 8 con Calle 12,6.983918,-73.048085,sitme
+150891,Calle 14 con Carrera 7,6.982406,-73.048527,sitme
+150892,Calle 14 con Carrera 6,6.981913,-73.049695,sitme
+150893,Carrera 6 con Calle 14,6.981196,-73.049445,sitme
+150894,Carrera 6 con Calle 16,6.979987,-73.049043,sitme
+150895,Carrera 6 con Calle 14,6.979893,-73.049010,sitme
+150897,Calle 17 con Carrera 4,6.978960,-73.050426,sitme
+150898,Carrera 17 1W Hoyo Grande,6.977687,-73.051345,sitme
+150899,Calle 17 con Carrera 0W Villa Marcela,6.976843,-73.053055,sitme
+150900,Calle 17 con Carrera 2W,6.974838,-73.054710,sitme
+150901,Tejaditos,6.973771,-73.055763,sitme
+150902,Carrera 5W con Calle 16D,6.972691,-73.057008,sitme
+150903,Tejaditos,6.972065,-73.060374,sitme
+150904,Carrera 2W con Calle 23,6.972057,-73.051923,sitme
+150905,Cisnes,6.970896,-73.050388,sitme
+150906,Salida de los Cisnes,6.973754,-73.046081,sitme
+150907,Condominio Hacienda San Juan,6.975649,-73.045752,sitme
+150908,EDS Barlovento,6.978008,-73.046067,sitme
+150909,EDS el Molino del Viento,6.985159,-73.043112,sitme
+150910,Los Troncos,6.988938,-73.043248,sitme
+150911,Cabecera del Llano,6.991443,-73.045747,sitme
+150912,La Normal,6.993137,-73.047119,sitme
+150915,Quinta Granada,7.000629,-73.053182,sitme
+150919,Campo Alegre,7.023960,-73.063268,sitme
+150921,Palmichal,7.038640,-73.073960,sitme
+150922,Menzuly,7.043839,-73.077529,sitme
+150923,Estación Estancia,7.049922,-73.080945,sitme
+150928,Estación Lagos,7.066726,-73.099550,sitme
+150929,Estación Cañaveral Vagón Norte,7.071155,-73.105319,sitme
+150933,Estación de Transferencia Provenza Oriental,7.090985,-73.109108,sitme
+150934,Antonia Santos,7.100780,-73.111551,sitme
+150935,Conucos,7.106471,-73.113028,sitme
+150936,Carrera 27 con Calle 55,7.109794,-73.114306,sitme
+150937,Parque Turbay,7.115233,-73.115030,sitme
+150938,Carrera 27 con Calle 37,7.120163,-73.116066,sitme
+150939,Decoriente,7.124303,-73.117676,sitme
+150940,Carrera 27 con Calle 19,7.130115,-73.119521,sitme
+150941,SENA,7.134157,-73.120176,sitme
+150942,Carrera 27 con Calle 11,7.136829,-73.120237,sitme
+150943,Transferencia Parque Estación UIS,7.137406,-73.122174,sitme
+150944,Carrera 26 con Calle 13,7.134943,-73.121356,sitme
+150945,Bulevar Santander Carrera 22,7.132746,-73.124027,sitme
+150946,Bulevar Santander Carreras 17-18,7.127771,-73.127389,sitme
+150949,Estación Chorreras,7.116919,-73.126065,sitme
+150950,La Rosita Centro Comercial,7.113220,-73.123802,sitme
+150951,Diagonal 15 con Avenida la Rosita,7.112237,-73.121742,sitme
+150952,Estación la Isla,7.107841,-73.116230,sitme
+150953,Diagonal 15 con Calle 60,7.106952,-73.115041,sitme
+150954,Antonia Santos,7.101081,-73.111796,sitme
+150955,Estación Diamante,7.095276,-73.110660,sitme
+150958,Puente Peatonal Hormigueros Occidental,7.078338,-73.108324,sitme
+150959,Puente Peatonal Molinos Occidental,7.074383,-73.108395,sitme
+150960,Estación Cañaveral,7.070845,-73.105306,sitme
+150961,Estación Lagos,7.066590,-73.099686,sitme
+150962,Estación la Riviera,7.064009,-73.096119,sitme
+150965,Mac Pollo,7.056721,-73.084001,sitme
+150966,Estación la Estancia,7.049583,-73.080827,sitme
+150967,Estación Menzuly,7.043678,-73.077679,sitme
+150969,Pretecor,7.026671,-73.066401,sitme
+150970,Estación Campo Alegre,7.023867,-73.063430,sitme
+150971,Estación Españolita,7.017234,-73.057664,sitme
+150972,Portal de Piedecuesta,7.002448,-73.055564,sitme
+150974,San Francisco,6.997537,-73.051326,sitme
+150975,San Luis,6.993825,-73.047709,sitme
+150976,Puerto Madero,6.992539,-73.046812,sitme
+150977,Cabecera del Llano,6.991199,-73.045648,sitme
+150978,EDS el Molino,6.985542,-73.043008,sitme
+150979,Lomas del Viento,6.981503,-73.044709,sitme
+150980,EDS Barlovento,6.978216,-73.046097,sitme
+150981,Condominio Hacienda San Miguel,6.975770,-73.045776,sitme
+150982,Carrera 2W con Calle 24B,6.970996,-73.051312,sitme
+150983,Carrera 2W con Calle 24,6.971245,-73.051487,sitme
+150984,Portal del Valle,6.974396,-73.052627,sitme
+150985,Portal del Valle,6.974556,-73.052791,sitme
+151001,Puente Peatonal la Rosita,7.113406,-73.123994,sitme
+151003,Estación San Mateo,7.118972,-73.126762,sitme
+151098,Conjunto Residencial Moravia,7.088687,-73.108906,sitme
+151099,Calle 105 con Carrera 25,7.086893,-73.110015,sitme
+151100,MasxMenos,7.085442,-73.112162,sitme
+151101,Calle 105 con Carrera 21,7.085422,-73.115793,sitme
+151102,Colegio INEM,7.084533,-73.118634,sitme
+151103,Colegio Divino Niño,7.083796,-73.119833,sitme
+151104,Transversal Metropolitana Calle 104C,7.084134,-73.121507,sitme
+151105,Transversal Metropolitana Calle 103B,7.086371,-73.122362,sitme
+151106,Transversal Metropolitana Carrera 14 Venecia,7.088369,-73.123788,sitme
+151107,Transversal Metropolitana Carrera 13A,7.088705,-73.126374,sitme
+151108,Terminal de Transportes de Bucaramanga,7.087603,-73.129757,sitme
+151109,Puente el Bueno,7.089110,-73.133206,sitme
+151110,Barrio Bucaramanga,7.094002,-73.129140,sitme
+151111,Calle 65 con Carrera 7,7.094615,-73.126537,sitme
+151112,Barrio Guayacanes,7.097874,-73.125427,sitme
+151113,Calle 61 con Carrera 1 Occidente,7.098392,-73.126390,sitme
+151114,Carrera 2 Occidente con Calle 64,7.099245,-73.127746,sitme
+151115,Carrera 2 Occidente con Calle 57,7.101231,-73.130213,sitme
+151116,Calle 55 con Carrera 1 Occidente,7.102971,-73.130318,sitme
+151117,Calle 55 con Carrera 3,7.104098,-73.127948,sitme
+151118,Calle 55 con Carrera 6,7.103870,-73.126193,sitme
+151119,Calle 61 con Carrera 7,7.102816,-73.124199,sitme
+151120,Centro Comercial Acrópolis Calle 56 con Diagonal 14,7.104719,-73.122364,sitme
+151121,Carrera 15 con Calle 55,7.107301,-73.121178,sitme
+151122,Carrera 17 con Calle 55,7.108345,-73.119710,sitme
+151124,Calle 56 con Carrera 15,7.106707,-73.120482,sitme
+151125,Calle 56 con Carrera 14 Macaregua,7.105924,-73.121358,sitme
+151126,Unidades Tecnológicas de Santander,7.104360,-73.123087,sitme
+151127,Calle 57 con Carrera 7,7.103160,-73.124872,sitme
+151128,Calle 57 con Carrera 3,7.103920,-73.126548,sitme
+151129,Calle 55 con Carrera 3,7.104174,-73.128235,sitme
+151130,Balconcitos,7.103538,-73.130547,sitme
+151131,Carrera 2 Occidente con Calle 55A,7.101924,-73.130773,sitme
+151132,Recrear el Mutis,7.100491,-73.129703,sitme
+151133,Carrera 2 Occidente con Calle 60 Iglesia Consolata,7.099965,-73.129308,sitme
+151134,Carrera 2W con Calle 63,7.099287,-73.127994,sitme
+151135,Carrera 10 con Calle 64 Cancha el Bueno,7.097202,-73.127021,sitme
+151136,Calle 65 con Carrera 3,7.094507,-73.128554,sitme
+151137,Plaza de Mercado Campesino,7.093182,-73.130244,sitme
+151138,Puente el Bueno,7.088731,-73.133365,sitme
+151139,Terminal de Transportes,7.087365,-73.129455,sitme
+151140,Bomba San Fermín,7.088102,-73.123367,sitme
+151141,Transversal Metropolitana Calle 103,7.087036,-73.122439,sitme
+151142,Transversal Metropolitana Calle 104A,7.084463,-73.121856,sitme
+151143,Colegio Divino Niño,7.083224,-73.120552,sitme
+151144,Colegio INEM,7.084140,-73.119125,sitme
+151145,Calle 105 con Carrera 20,7.085365,-73.117235,sitme
+151146,Calle 105 con Carrera 22,7.085303,-73.114769,sitme
+151147,Parroquia Cristo Resucitado,7.085296,-73.112489,sitme
+151148,Calle 105 con Carrera 25,7.087060,-73.109690,sitme
+151150,Diagonal 15 con Calle 55,7.109002,-73.117429,sitme
+151152,Estación Chorreras,7.117046,-73.126004,sitme
+151154,Estación Quebradaseca,7.122289,-73.128083,sitme
+151155,Estación Quebradaseca,7.121980,-73.128073,sitme
+151156,Estación San Mateo,7.118677,-73.126752,sitme
+151157,Estación Chorreras,7.116571,-73.125930,sitme
+151158,Diagonal 15 con Calle 56,7.108267,-73.116761,sitme
+151272,Calle 56 con Diagonal 15,7.108322,-73.117360,sitme
+151273,Portal Norte,7.147105,-73.130443,sitme
+151274,Ancianato Albeiro Vargas,7.145115,-73.132439,sitme
+151275,Casetas el Bosque,7.145203,-73.132822,sitme
+151276,Carrera 15 con Calle 3N San Rafael,7.144018,-73.135549,sitme
+151277,La Virgen,7.141111,-73.133341,sitme
+151278,Carrera 15 con Calle 4,7.140406,-73.133088,sitme
+151279,Carrera 15 con Calle 9,7.136813,-73.131788,sitme
+151280,Carrera 15 con Calle 9,7.136728,-73.131632,sitme
+151282,Carrera 15 con Calle 11,7.135005,-73.130868,sitme
+151283,Carrera 15 con Calle 13,7.133564,-73.130769,sitme
+151284,Carrera 15 con Calle 16,7.131199,-73.130294,sitme
+151285,Carrera 15 con Calle 15,7.131611,-73.130210,sitme
+151286,Carrera 15 con Calle 19,7.128645,-73.129805,sitme
+151287,Carrera 15 con Calle 18,7.129090,-73.129712,sitme
+151288,Carrera 15 con Calle 21,7.126461,-73.129346,sitme
+151289,Carrera 15 con Calle 22,7.125679,-73.129048,sitme
+154170,Calle 10 con Carrera 23,7.137183,-73.123998,sitme
+154171,Colegio Bethlemitas,7.135605,-73.130166,sitme
+155754,Parque de los Niños,7.125051,-73.118336,sitme
+159204,SENA,7.133430,-73.120176,sitme
+163009,Nueva Colombia,6.996277,-73.083566,sitme
+163010,Fundación Nueva Colombia,6.996224,-73.081920,sitme
+163011,Quebrada Nueva Colombia,6.996159,-73.079795,sitme
+163012,Los Bambúes,6.994844,-73.078434,sitme
+163014,Primera y Guatiguara,6.990908,-73.073822,sitme
+163017,Sede UIS - Guatiguara,6.995531,-73.066090,sitme
+163018,Sede UIS Guatiguara,6.995677,-73.066225,sitme
+163020,Asopender,6.993255,-73.067383,sitme
+163021,SENA Guatiguara,6.991751,-73.067564,sitme
+163023,Puerto Nuevo,6.991314,-73.068980,sitme
+163024,La Vega,6.990650,-73.070773,sitme
+163025,Barrio el Paraíso,6.998155,-73.062533,sitme
+163157,Coovicop Guatiguara,6.999318,-73.061485,sitme
+163158,Kilómetro 4 Vía Guatiguara,7.000909,-73.059194,sitme
+163159,Portal de Santillana,7.001610,-73.057659,sitme
+163549,Colegio Tecnológico,7.137774,-73.118885,sitme
+163601,Carrera 27 con Calle 19,7.129938,-73.119781,sitme
+163623,Carrera 27 con Calle 34,7.123394,-73.117409,sitme
+163624,Carrera 27 con Calle 37,7.120070,-73.116273,sitme
+163634,Parque Turbay,7.115156,-73.115247,sitme
+163642,Carrera 27 con Calle 55,7.109673,-73.114523,sitme
+163881,Asopender,6.993156,-73.067492,sitme
+163923,Conjunto Residencial la Vega de San Roque,6.994851,-73.078270,sitme
+163924,Quebrada Nueva Colombia,6.996081,-73.079672,sitme
+163926,Matecaña,6.996212,-73.083461,sitme
+164162,Zafiro (Carrera 2 con Calle 11),6.982950,-73.053991,sitme
+164163,Calle 08 con Carrera 3,6.985515,-73.054105,sitme
+164164,Carrera 3 con Calle 10,6.983939,-73.053427,sitme
+164165,Carrera 2 con Calle 7,6.985308,-73.055020,sitme
+164166,Carrera 2 con Calle 4,6.987444,-73.056407,sitme
+164167,Calle 3 con Carrera 2,6.988773,-73.056250,sitme
+164168,Carrera 4 con Calle 1C,6.990821,-73.055368,sitme
+164169,Carrera 4 con Calle 1B,6.991421,-73.055608,sitme
+164170,Carrera 4 con Calle 0,6.993962,-73.057589,sitme
+164171,Carrera 4 con Calle 0,6.992325,-73.056440,sitme
+164172,Carrera 4 con Calle 3,6.995875,-73.058558,sitme
+164650,Conucos,7.107715,-73.114219,sitme
+164913,Centro Comercial De La Cuesta,7.000050,-73.054111,sitme
+164918,Calle 3AN con Carrera 8,6.998896,-73.054846,sitme
+164926,Calle 3AN con Carrera 6,6.997505,-73.055831,sitme
+164930,Calle 3AN con Carrera 5 la Argentina,6.996906,-73.056455,sitme
+164931,Calle 3AN con Carrera 4,6.996265,-73.057973,sitme
+164932,Carrera 4 con Calle 1AD,6.993929,-73.057626,sitme
+164933,Carrera 4 # 0-30,6.992339,-73.056510,sitme
+164934,Carrera 4 con Avenida 1B,6.991389,-73.055646,sitme
+164935,Torres de Campo Verde,6.990817,-73.055400,sitme
+164936,Calle 2 con Carrera 3,6.990168,-73.056548,sitme
+164937,Calle 2 con Carrera 2,6.989610,-73.057402,sitme
+164938,Cancha los Tigres,6.987653,-73.057685,sitme
+164939,Calle 2 con Carrera 3 Chacarita,6.987264,-73.056475,sitme
+164940,Zafiro (Carrera 2 con Calle 9),6.984113,-73.054538,sitme
+165014,Altamira (Calle 5 con Carrera 13),7.064326,-73.082253,sitme
+165015,Calle 5 con Carrera 10,7.063559,-73.084444,sitme
+165016,Carrera 8 con Calle 3,7.064082,-73.086846,sitme
+165017,Conjunto Residencial Paragüitas I,7.065683,-73.087702,sitme
+165018,Jardín Botánico Eloy Valenzuela,7.068048,-73.089932,sitme
+165019,Colegio Vicente Azuero,7.068447,-73.092004,sitme
+165020,Calle 41 con Carrera 4,7.069909,-73.094978,sitme
+165021,Calle 39 con Carrera 5 Plaza la Colmena,7.069629,-73.096694,sitme
+165022,Plaza la Colmena,7.069759,-73.097601,sitme
+165023,Carrera 29 con Calle 8,7.071177,-73.098113,sitme
+165024,Parque Acualago,7.072375,-73.101446,sitme
+165025,Supermercado la Canasta,7.072451,-73.104259,sitme
+165026,Carrera 12 con Calle 27,7.073354,-73.105371,sitme
+165123,Iglesia Santa María de los Lagos,7.070288,-73.097664,sitme
+165136,Carrera 29 con Calle 8,7.072172,-73.100204,sitme
+166038,Centro Comercial Cañaveral,7.070255,-73.106609,sitme
+166054,Centro Comercial Parque Caracolí,7.072426,-73.105325,sitme
+166061,Parque Acualago,7.072299,-73.101658,sitme
+166091,Carrera 3 con Calle 48,7.068893,-73.092642,sitme
+166092,Colegio Vicente Azuero,7.068192,-73.091037,sitme
+166133,Hospital San Juan de Dios,7.063854,-73.086868,sitme
+166134,Plaza de Mercado Floridablanca,7.061627,-73.085972,sitme
+166135,Dirección de Tránsito de Floridablanca,7.059625,-73.085219,sitme
+166154,Calle 11 con Carrera 8 Servientrega,7.058506,-73.083470,sitme
+166155,Calle 205 con Carrera 38A,7.059412,-73.081612,sitme
+166156,Limoncito (Calle 5),7.064994,-73.080262,sitme
+166157,Calle 205 con Carrera 40,7.061179,-73.079161,sitme
+166169,Carrera 40 con Calle 204B los Andes,7.062055,-73.079406,sitme
+170489,Sede Recreacional Lomas del Viento,6.981127,-73.044759,sitme
+170504,Cendas,7.083191,-73.089998,sitme
+170505,Carrera 54 con Calle 141,7.082036,-73.090040,sitme
+170512,Calle 142 con Carrera 55,7.080794,-73.089422,sitme
+170516,Parque de la Familia - Cendas,7.080198,-73.088296,sitme
+170530,Carrera 9E con Calle 33,7.078616,-73.088216,sitme
+171017,Calle 30 con Carrera 7E,7.076957,-73.088347,sitme
+171023,Calle 30 con Carrera 5E,7.076174,-73.089479,sitme
+171031,Calle 30 con Carrera 3E,7.075481,-73.090489,sitme
+171032,La Hacienda,7.076326,-73.093520,sitme
+171056,Carrera 3 con Calle 15,7.078230,-73.095803,sitme
+171057,Carrera 3 con Calle 13,7.079469,-73.097139,sitme
+171058,Calle 11 con Carrera 5,7.080043,-73.098280,sitme
+171059,Plaza de Mercado Santana,7.082136,-73.099107,sitme
+171095,Calle 4 con Carrera 10,7.082954,-73.100635,sitme
+171115,Puente Peatonal la Gallera,7.086643,-73.100795,sitme
+171116,Puente Peatonal la Castellana,7.086755,-73.104163,sitme
+171117,Calle 114 con Carrera 28 Niza,7.087555,-73.106031,sitme
+171301,Diagonal 105 con Transversal 29,7.090267,-73.106961,sitme
+171302,Plaza Satélite,7.091539,-73.105747,sitme
+171303,Carrera 33 con Calle 109,7.090742,-73.105188,sitme
+171304,CAI Niza,7.088113,-73.105809,sitme
+171306,Puente Peatonal la Gallera,7.086366,-73.100814,sitme
+171307,Casetas de Villabel,7.083155,-73.101195,sitme
+171308,Calle 4 con Carrera 10,7.082983,-73.100395,sitme
+171309,Plaza de Mercado Santana,7.082283,-73.099291,sitme
+171310,Calle 8 con Carrera 4,7.079758,-73.097903,sitme
+171311,Carrera 3 con Calle 13,7.079385,-73.097317,sitme
+171312,Carrera 3 con Calle 15,7.078315,-73.096198,sitme
+171313,La Hacienda,7.076349,-73.093217,sitme
+171314,Calle 30 con Carrera 1,7.075552,-73.091287,sitme
+171315,Calle 29A con Carrera 3E,7.075041,-73.090108,sitme
+171316,Calle 28 con Carrera 5E,7.074391,-73.088947,sitme
+171446,Calle 28 con Carrera 7E,7.075319,-73.087404,sitme
+171447,Calle 28 con Carrera 8AE,7.076012,-73.086410,sitme
+171448,Carrera 9E con Calle 30,7.077511,-73.087027,sitme
+171449,Calle 31 con Carrera 9E,7.078887,-73.087446,sitme
+171451,Carrera 54 con Calle 142,7.081283,-73.090007,sitme
+171452,Cendas,7.083364,-73.090013,sitme
+171483,Carrera 11E con Calle 30A,7.079611,-73.086473,sitme
+171493,Calle 30 con Carrera 9E,7.078155,-73.086999,sitme
+171581,Carrera 11 con Calle 11,7.079748,-73.101145,sitme
+171582,Carrera 12 con Calle 12,7.078699,-73.103372,sitme
+171601,Carrera 12 con Calle 16,7.077293,-73.103626,sitme
+171602,Carrera 12 con Calle 23,7.074361,-73.104569,sitme
+171608,Carrera 12 con Calle 19,7.076023,-73.104072,sitme
+171691,Carrera 21 con Calle 54,7.109913,-73.116844,sitme
+171696,Parque la Concordia,7.113423,-73.118595,sitme
+171698,Carrera 21 con Calle 37,7.118245,-73.120949,sitme
+171699,Carrera 21 con Calle 34,7.120665,-73.121757,sitme
+171700,Parque Antonia Santos,7.122454,-73.122566,sitme
+171701,Carrera 21 con Calle 20,7.128387,-73.124416,sitme
+171702,Carrera 21 con Calle 28,7.124977,-73.123538,sitme
+171703,Carrera 21 con Calle 15,7.132421,-73.125187,sitme
+171804,Carrera 22 con Calle 22,7.126657,-73.123164,sitme
+171805,Parque Antonia Santos,7.122863,-73.121753,sitme
+171806,Carrera 22 con Calle 34,7.121279,-73.121197,sitme
+171807,Carrera 22 con Calle 39,7.117967,-73.119814,sitme
+171808,Carrera 22 con Calle 45,7.116380,-73.119080,sitme
+171809,Parque la Concordia,7.113771,-73.117905,sitme
+171810,Carrera 22 con Calle 53,7.110908,-73.116359,sitme
+171850,Carrera 22 con Calle 55,7.109333,-73.115831,sitme
+171961,Carrera 12 con Calle 22,7.074215,-73.104601,sitme
+171965,Carrera 12 con Calle 19,7.075986,-73.103921,sitme
+171966,Plaza de Mercado Villabel,7.078675,-73.103002,sitme
+171967,Carrera 11 con Calle 8,7.080023,-73.100934,sitme
+171968,Estación de Bombeo AMB,7.081620,-73.100525,sitme
+172072,Estación Barrio Caracolí,7.070669,-73.083194,sitme
+172073,Calle 8 con Carrera 6,7.070677,-73.081205,sitme
+172074,Carrera 7 con Calle 5,7.069601,-73.081221,sitme
+172075,Sector 18,7.067451,-73.082090,sitme
+172076,Sector 19,7.067529,-73.082954,sitme
+172077,Mercomfenalco Bucarica,7.068855,-73.084281,sitme
+172078,Sector 10-10,7.069513,-73.085653,sitme
+172079,Cancha Bucarica,7.069069,-73.086946,sitme
+172080,Sector 3-3,7.068996,-73.088896,sitme
+172628,Sector 3-2,7.068805,-73.089194,sitme
+172629,Sector 6-5,7.068834,-73.087730,sitme
+172630,Sector 13-3,7.067618,-73.085834,sitme
+172631,Sede Bomberos de Floridablanca,7.066683,-73.083627,sitme
+172632,Sector 21-9,7.067650,-73.081906,sitme
+172633,Carrera 6 con Calle 5,7.069618,-73.081718,sitme
+172634,Calle 7A con Carrera 5,7.070341,-73.081707,sitme
+172682,Avenida 60 con Calle 142,7.083943,-73.084947,sitme
+172683,Iglesia el Carmen,7.084669,-73.086696,sitme
+172684,Avenida 60 con Calle 46,7.085647,-73.088365,sitme
+172685,Carrera 8 con Calle 49,7.087563,-73.088670,sitme
+172686,Calle 50 con Carrera 9,7.087773,-73.089491,sitme
+172687,Plaza de Mercado Villaluz,7.087891,-73.091072,sitme
+172688,Calle 53 con Carrera 15A,7.089339,-73.092301,sitme
+172689,Calle 53 con Carrera 13,7.090111,-73.091224,sitme
+172690,Carrera 13 con Calle 55A,7.091747,-73.090901,sitme
+172734,Calle 53 con Carrera 13 Cancha Alares,7.093345,-73.091336,sitme
+172735,Calle 58 con Carrera 14A,7.093126,-73.092273,sitme
+172736,Carrera 15 con Calle 57,7.092556,-73.092624,sitme
+172737,Carrera 15 con Calle 57A,7.091503,-73.093489,sitme
+172738,Carrera 15A con Calle 57,7.092280,-73.093843,sitme
+172739,Santa Helena de la Sierra,7.093643,-73.094936,sitme
+172740,Calle 59 con Carrera 18A,7.093251,-73.095985,sitme
+172741,Carrera 20 con Calle 107 Campanazo,7.093278,-73.096429,sitme
+172742,San Bernardo,7.093427,-73.097470,sitme
+172743,Calle 107 con Carrera 37,7.091890,-73.101283,sitme
+172744,Carrera 37 con Calle 119,7.089884,-73.101542,sitme
+172745,Virgen la Castellana,7.088477,-73.103045,sitme
+172747,Iglesia la Inmaculada,7.089620,-73.104640,sitme
+172864,Plaza Satélite,7.091408,-73.106143,sitme
+172865,Transversal 29 con Diagonal 105,7.090019,-73.107089,sitme
+172946,Lote Estación Ferrocarril (Café Madrid),7.162681,-73.139489,sitme
+173188,Carrera 8B con Calle 35 AN,7.164188,-73.139338,sitme
+173189,Iglesia Perpetuo Socorro,7.110748,-73.120774,sitme
+173774,Carrera 17 con Calle 51A,7.110295,-73.120743,sitme
+174693,Virgen de la Castellana,7.088434,-73.103311,sitme
+174694,Colegio Isidro Caballero,7.090166,-73.101405,sitme
+174695,Calle 107 con Carrera 39,7.092662,-73.100933,sitme
+174696,San Bernardo,7.093319,-73.097871,sitme
+174697,Carrera 8-B con Calle 34-AN,7.162307,-73.140903,sitme
+174698,Calle 59 con Carrera 18A,7.093248,-73.095717,sitme
+174700,Calle 34N con Carrera 8C,7.161107,-73.140135,sitme
+174701,Carrera 16 con Calle 56,7.090888,-73.093625,sitme
+174702,Carrera 14 con Calle 58,7.092321,-73.091611,sitme
+174703,Cancha Alares,7.092991,-73.090951,sitme
+174704,Calle 51 con Carrera 12,7.087899,-73.091419,sitme
+174705,Carrera 8 con Calle 49,7.087715,-73.089262,sitme
+174706,CAI el Carmen,7.086846,-73.089069,sitme
+174707,Puente Peatonal Colegio el Carmen,7.085184,-73.088211,sitme
+174708,Avenida 60 con Calle 139,7.084002,-73.085780,sitme
+174709,Vía la Cemento Girón,7.160113,-73.140718,sitme
+175128,Avenida Café Madrid Carrera 10,7.158269,-73.141395,sitme
+175129,Cacique Condominio,7.098238,-73.108960,sitme
+175130,La Granjita,7.100647,-73.108347,sitme
+175131,Y Entrada Cementerio las Colinas,7.103967,-73.106269,sitme
+175132,Carrera 45 con Calle 64,7.106492,-73.106376,sitme
+175133,Calle 62 con Carrera 45,7.107947,-73.106065,sitme
+175134,Calle 56 con Carrera 46,7.109773,-73.105399,sitme
+175135,Pizza Ritmo,7.110120,-73.103271,sitme
+175244,Carrera 50 con Calle 54,7.112179,-73.102758,sitme
+175245,Carrera 50 con Calle 53,7.113745,-73.102660,sitme
+175246,Carrera 51 con Calle 50 los Cedros,7.117115,-73.102362,sitme
+175247,Carrera 55 con Calle 50,7.118033,-73.102751,sitme
+175248,Carrera 55 con Calle 51,7.117426,-73.100971,sitme
+175249,Carrera 54 con Calle 52,7.115733,-73.100823,sitme
+175250,Carrera 52 con Calle 52,7.115801,-73.102018,sitme
+175251,Glorieta Pan de Azúcar,7.115749,-73.102877,sitme
+175469,Barrio la Libertad,7.095161,-73.106903,sitme
+175496,Bosconia,7.154486,-73.111966,sitme
+175497,Ferretería Chucho,7.149412,-73.117309,sitme
+175498,Carrera 34A con Calle 16N,7.152875,-73.123387,sitme
+175499,Droguería Ciudad Norte,7.148736,-73.126142,sitme
+175500,CAI la Esperanza,7.146318,-73.126461,sitme
+175501,Carrera 26 con Calle 8N,7.145997,-73.123951,sitme
+175502,Calle 1 con Carrera 20,7.143527,-73.128049,sitme
+175503,Colseguros,7.147080,-73.133875,sitme
+175909,Colegio Café Madrid,7.162789,-73.140404,sitme
+176042,Retorno las Hamacas,7.158979,-73.137190,sitme
+176043,Balconcitos del Kennedy,7.155713,-73.137674,sitme
+176044,Las Hamacas,7.157752,-73.137234,sitme
+176045,Carrera 12 con Calle 21N,7.154188,-73.135729,sitme
+176079,Plaza de Mercado Kennedy,7.152293,-73.134811,sitme
+176080,Hospital del Norte,7.148828,-73.134280,sitme
+176419,Villa España,7.078002,-73.111077,sitme
+176420,Parque San Agustín,7.075673,-73.111684,sitme
+176422,Iroka,7.069716,-73.109670,sitme
+176460,Foscal Internacional Fosunab,7.071208,-73.113801,sitme
+176740,Tejar Norte,7.150494,-73.135583,sitme
+176741,Carrera 10 con Calle 18N,7.152577,-73.136118,sitme
+176742,Carrera 10 con Calle 21,7.153617,-73.136891,sitme
+176743,Villa Alegría,7.160566,-73.137530,sitme
