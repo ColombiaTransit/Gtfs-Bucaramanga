@@ -5,6 +5,7 @@ on:
     paths:
       - data/**
       - scripts/build_gtfs.py
+      - scripts/merge_feeds.py
       - scripts/release_notes.py
       - .github/workflows/release.yml
   schedule:
@@ -40,9 +41,12 @@ jobs:
           set -euo pipefail
           day="$(TZ=America/Bogota date +%Y.%m.%d)"
           (cd release/validation && zip -qr ../validation-report.zip .)
-          # The asset name is fixed: releases/latest/download/gtfs-bucaramanga.zip
+          (cd release/validation-metropolitana && zip -qr ../validation-report-metropolitana.zip .)
+          # The asset names are fixed: releases/latest/download/<name>
           gh release create "v$day-$GITHUB_RUN_NUMBER" \
             release/gtfs-bucaramanga.zip \
+            release/gtfs-bucaramanga-metropolitana.zip \
             release/validation-report.zip \
+            release/validation-report-metropolitana.zip \
             --target "$GITHUB_SHA" --latest \
             --title "Bucaramanga GTFS $day" --notes-file notes.md
