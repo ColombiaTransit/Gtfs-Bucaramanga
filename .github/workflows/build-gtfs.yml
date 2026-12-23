@@ -16,14 +16,24 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: Get the city bus feed
+        uses: actions/checkout@v4
+        with:
+          repository: ColombiaTransit/Gtfs-bucaramanga-urbana
+          path: urbana
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install 'holidays>=0.60,<1'
       - name: Unit tests
         run: python -m unittest discover -s tests -v
-      - name: Build feed
-        run: python scripts/build_gtfs.py
+      - name: Build both feeds for the same day and merge them
+        run: |
+          set -euo pipefail
+          day="$(TZ=America/Bogota date +%F)"
+          python scripts/build_gtfs.py --start "$day"
+          python urbana/scripts/build_gtfs.py --start "$day" --output build/urbana.zip
+          python scripts/merge_feeds.py build/gtfs-bucaramanga.zip build/urbana.zip build/gtfs-bucaramanga-metropolitana.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -38,12 +48,16 @@ jobs:
             sleep 10
           done
           java -jar validator.jar -i build/gtfs-bucaramanga.zip -o build/validation -c co
+          java -jar validator.jar -i build/gtfs-bucaramanga-metropolitana.zip -o build/validation-metropolitana -c co
           python3 - <<'PY'
           import json, sys
-          notices = json.load(open('build/validation/report.json')).get('notices', [])
-          for n in notices:
-              print(f"{n['severity']:8} {n['code']} ({n['totalNotices']})", n['sampleNotices'][:2])
-          sys.exit(any(n['severity'] == 'ERROR' for n in notices))
+          failed = False
+          for name in ('validation', 'validation-metropolitana'):
+              print(name)
+              for n in json.load(open(f'build/{name}/report.json')).get('notices', []):
+                  print(f"{n['severity']:8} {n['code']} ({n['totalNotices']})", n['sampleNotices'][:2])
+                  failed |= n['severity'] == 'ERROR'
+          sys.exit(failed)
           PY
       - name: Preview release notes
         run: python scripts/release_notes.py build | tee "$GITHUB_STEP_SUMMARY"
@@ -53,5 +67,7 @@ jobs:
           name: gtfs-bucaramanga
           path: |
             build/gtfs-bucaramanga.zip
+            build/gtfs-bucaramanga-metropolitana.zip
             build/validation/
+            build/validation-metropolitana/
           retention-days: 7

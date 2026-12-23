@@ -2,7 +2,12 @@
 
 GTFS feed for Metrolínea / SITME, the mass transit system of Bucaramanga, Floridablanca and Piedecuesta in Santander, Colombia.
 
-**Download:** https://github.com/ColombiaTransit/Gtfs-Bucaramanga/releases/latest/download/gtfs-bucaramanga.zip
+**Download one of the two:**
+
+- [gtfs-bucaramanga.zip](https://github.com/ColombiaTransit/Gtfs-Bucaramanga/releases/latest/download/gtfs-bucaramanga.zip): Metrolínea / SITME only
+- [gtfs-bucaramanga-metropolitana.zip](https://github.com/ColombiaTransit/Gtfs-Bucaramanga/releases/latest/download/gtfs-bucaramanga-metropolitana.zip): Metrolínea / SITME and the city buses in one feed, with shared stops
+
+Do not load the combined feed together with the separate feeds: all trips would then be there twice.
 
 This feed is unofficial. Lines and stops come from the route data of SITME. The passing times are estimates, and the hours come from sources of different dates. The [release notes](https://github.com/ColombiaTransit/Gtfs-Bucaramanga/releases/latest) list all assumptions.
 
@@ -21,7 +26,7 @@ This feed is unofficial. Lines and stops come from the route data of SITME. The 
 | RD27-15 | Portal del Valle - UIS |
 | AN3 | Bosconia - Portal Norte |
 
-The other city buses are in [gtfs-bucaramanga-urbana](https://github.com/ColombiaTransit/gtfs-bucaramanga-urbana).
+The city buses come from [Gtfs-bucaramanga-urbana](https://github.com/ColombiaTransit/Gtfs-bucaramanga-urbana), which also has its own release.
 
 ## Building and releasing
 
@@ -33,6 +38,8 @@ python scripts/build_gtfs.py
 This writes `build/gtfs-bucaramanga.zip` from the tables in `data/`. The calendar covers three months from the build date; use `--start` for another date. [PROVENANCE.md](data/PROVENANCE.md) describes every table and how it was made.
 
 *Build and validate GTFS* does the same with tests and the MobilityData validator. *Release GTFS* publishes the feed when the data or scripts change on `main`, and every month to extend the calendar. The download address stays the same.
+
+*Build and validate GTFS* also builds the city bus feed from the `main` branch of its repository and joins both with `scripts/merge_feeds.py`. A stop that the city bus feed copied from SITME (`sitme-150803`) gets the ID of SITME again (`150803`). A change in the city bus feed reaches the combined feed with the next monthly release. To have it at once, start *Release GTFS* by hand.
 
 *Scrape SITME route data* saves the route data of SITME every Monday as an artifact. It does not change the feed.
 

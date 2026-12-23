@@ -15,6 +15,13 @@ def main(directory):
     with zipfile.ZipFile(directory / "gtfs-bucaramanga.zip") as z:
         rows = lambda name: list(csv.DictReader(io.StringIO(z.read(name + ".txt").decode())))
         routes, stops, info, bands = rows("routes"), rows("stops"), rows("feed_info")[0], rows("frequencies")
+    with zipfile.ZipFile(directory / "gtfs-bucaramanga-metropolitana.zip") as z:
+        size = lambda name: len(list(csv.DictReader(io.StringIO(z.read(name + ".txt").decode()))))
+        all_routes, all_stops = size("routes"), size("stops")
+    area = json.loads((directory / "validation-metropolitana/report.json").read_text())["notices"]
+    if any(n.get("severity") == "ERROR" for n in area):
+        raise SystemExit("Validator errors in the combined feed; refusing release")
+    area_warnings = sum(n.get("totalNotices", 0) for n in area if n.get("severity") == "WARNING")
     day = lambda d: f"{d[:4]}-{d[4:6]}-{d[6:]}"
 
     def hours(rid, service):
@@ -31,7 +38,12 @@ def main(directory):
 
 **Lines and stops are the official ones. The passing times are estimates, and the hours come from sources of different dates.**
 
-**Download:** https://github.com/ColombiaTransit/Gtfs-Bucaramanga/releases/latest/download/gtfs-bucaramanga.zip
+**Download one of the two:**
+
+- [gtfs-bucaramanga.zip](https://github.com/ColombiaTransit/Gtfs-Bucaramanga/releases/latest/download/gtfs-bucaramanga.zip): Metrolínea / SITME only.
+- [gtfs-bucaramanga-metropolitana.zip](https://github.com/ColombiaTransit/Gtfs-Bucaramanga/releases/latest/download/gtfs-bucaramanga-metropolitana.zip): Metrolínea / SITME and the [city buses](https://github.com/ColombiaTransit/Gtfs-bucaramanga-urbana) in one feed, with {all_routes} routes and {all_stops} stops. Where both use the same stop, it is in the feed once. Do not load it together with the separate feeds, because all trips would then be there twice. The [notes of the city bus feed](https://github.com/ColombiaTransit/Gtfs-bucaramanga-urbana/releases/latest) list the assumptions for those routes. MobilityData validator: errors 0, warnings {area_warnings}.
+
+The rest of these notes is about Metrolínea / SITME.
 
 The hours are the first and last departure from the first stop. With two headways, the short one is for the peak.
 
@@ -68,11 +80,11 @@ Valid from {day(info['feed_start_date'])} to {day(info['feed_end_date'])}. {len(
 - **P16N and P16S:** there are plans to join them as P16. SITME still has two routes.
 - **Stops** are at the centre of the area that SITME uses to detect a bus. The real stop can be some metres away.
 
-**Not included:**
+**Not included in gtfs-bucaramanga.zip:**
 
 - **RG27** (Girón - UIS). The start was announced for 17 December 2026, but no hours or street list were found.
 - **PTB and PTN**, which ended on 31 May 2026.
-- **The integrated city bus routes**, such as 3, 14 and 15. These belong to the [city bus feed](https://github.com/ColombiaTransit/gtfs-bucaramanga-urbana).
+- **The integrated city bus routes**, such as 3, 14 and 15. These are in the combined feed.
 - **Fares.**
 
 Corrections are welcome as an [issue](https://github.com/ColombiaTransit/Gtfs-Bucaramanga/issues), in Spanish or English. [PROVENANCE.md](https://github.com/ColombiaTransit/Gtfs-Bucaramanga/blob/main/data/PROVENANCE.md) describes how the data was made.
