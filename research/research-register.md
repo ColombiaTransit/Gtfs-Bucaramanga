@@ -684,3 +684,7 @@ The five source IDs must remain in the unchanged 950 route-STATIONS/checkpoint v
 The reproducible generator is [`scripts/build_sitme_gtfs_base.py`](../scripts/build_sitme_gtfs_base.py) and GitHub workflow [`build-sitme-gtfs-base.yml`](../.github/workflows/build-sitme-gtfs-base.yml). The detailed decision and output specification is [`SITME_GTFS_BASE.md`](SITME_GTFS_BASE.md).
 
 **Important:** This is a GTFS *foundation*, not an operationally publishable complete feed. No `trips.txt`, `stop_times.txt` or `calendar.txt` is invented. Departure times, trip durations, calendars and some pattern/shape discrepancies need specific source-backed follow-up. These are the next tasks, not another OSM validation round.
+
+## Realtime research follow-up — 2026-12-27
+
+See [SITME realtime investigation](sitme-realtime-2026-12-27.md) and [released static GTFS join evidence](sitme-realtime-join-2026-12-27.json). This supersedes earlier realtime hypotheses where directly tested. Public metadata and alert endpoints confirmed; no live monitoring payload or usable operator GTFS-RT endpoint established. Separate TPC GPS evidence and publication gates recorded.

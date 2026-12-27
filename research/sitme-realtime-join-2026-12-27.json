@@ -1,0 +1,500 @@
+{
+  "source_sha256": {
+    "detail.json": "708045baa24cfe67c1768fa794e5705f744f6a0c8361334ec53eeeed596810fd",
+    "stations.json": "cfc0866df3c6f28a6d685cc937c9553f80f18f1caff5e31261b4ef7e5cf6ee14"
+  },
+  "feeds": {
+    "metro": {
+      "sha256": "5a1e967bf93924012d2fec2819518f56b4bbb47d7febe8915329a50246b0c04a",
+      "routes": 12,
+      "stops": 502,
+      "trips": 33,
+      "stop_times": 2691,
+      "frequencies": 69,
+      "exact_times": {
+        "0": 69
+      }
+    },
+    "combined": {
+      "sha256": "93d80f2aa55ba76cddce1185ca0176454e650eed9af901aed4a81630a5d13255",
+      "routes": 57,
+      "stops": 1478,
+      "trips": 168,
+      "stop_times": 15048,
+      "frequencies": 352,
+      "exact_times": {
+        "0": 352
+      }
+    },
+    "tpc": {
+      "sha256": "ebf4ca6680a76dd7e50f757f4534fe781f56f55502e17e1e645fb2f8987f289d",
+      "routes": 45,
+      "stops": 1322,
+      "trips": 135,
+      "stop_times": 12357,
+      "frequencies": 283,
+      "exact_times": {
+        "0": 283
+      }
+    }
+  },
+  "source_route_records": 15,
+  "source_distinct_codes": 14,
+  "separate_station_rows": 529,
+  "separate_station_rows_active": 526,
+  "active_detail_rows": 10699,
+  "active_station_occurrences": 950,
+  "active_exact_occurrences_in_metro": 909,
+  "active_canonical_occurrences_in_metro": 913,
+  "active_canonical_occurrences_in_combined": 913,
+  "active_canonical_occurrences_in_tpc": 0,
+  "active_gtfs_route_matches": 12,
+  "active_source_routes_in_combined": 12,
+  "tpc_route_ids_overlapping_metro": [],
+  "metro_stop_ids_missing_from_combined": [],
+  "metro_stop_ids_shared_with_tpc": 0,
+  "routes": [
+    {
+      "source_route_id": "3302",
+      "source_code": "PTB",
+      "company_id": "99",
+      "gtfs_route_id": null,
+      "scope": "retired_exclude",
+      "detail_rows": 1012,
+      "station_occurrences": 89,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 84,
+      "canonical_stop_occurrences_in_metro": 84,
+      "canonical_stop_occurrences_in_combined": 84,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 0,
+      "pattern_matches": [],
+      "source_location_ids_not_in_metro": [
+        "150948",
+        "151149",
+        "151151",
+        "151153"
+      ]
+    },
+    {
+      "source_route_id": "3317",
+      "source_code": "PTN",
+      "company_id": "99",
+      "gtfs_route_id": null,
+      "scope": "retired_exclude",
+      "detail_rows": 597,
+      "station_occurrences": 28,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 25,
+      "canonical_stop_occurrences_in_metro": 25,
+      "canonical_stop_occurrences_in_combined": 25,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 0,
+      "pattern_matches": [],
+      "source_location_ids_not_in_metro": [
+        "151149",
+        "151151",
+        "151290"
+      ]
+    },
+    {
+      "source_route_id": "3341",
+      "source_code": "P16S",
+      "company_id": "99",
+      "gtfs_route_id": "P16S",
+      "scope": "active_static",
+      "detail_rows": 889,
+      "station_occurrences": 91,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 85,
+      "canonical_stop_occurrences_in_metro": 86,
+      "canonical_stop_occurrences_in_combined": 86,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 1,
+      "pattern_matches": [
+        {
+          "gtfs_stop_count": 91,
+          "lcs": 86,
+          "gtfs_missing_from_source": [
+            "150801",
+            "150810",
+            "150811",
+            "150871",
+            "150876"
+          ]
+        }
+      ],
+      "source_location_ids_not_in_metro": [
+        "150917",
+        "150926",
+        "150927",
+        "150963",
+        "150968"
+      ]
+    },
+    {
+      "source_route_id": "3342",
+      "source_code": "P16N",
+      "company_id": "99",
+      "gtfs_route_id": "P16N",
+      "scope": "active_static",
+      "detail_rows": 1066,
+      "station_occurrences": 89,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 74,
+      "canonical_stop_occurrences_in_metro": 76,
+      "canonical_stop_occurrences_in_combined": 76,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 1,
+      "pattern_matches": [
+        {
+          "gtfs_stop_count": 89,
+          "lcs": 76,
+          "gtfs_missing_from_source": [
+            "150800",
+            "150801",
+            "150810",
+            "150811",
+            "150815",
+            "150816",
+            "150864",
+            "150871",
+            "150876"
+          ]
+        }
+      ],
+      "source_location_ids_not_in_metro": [
+        "150916",
+        "150917",
+        "150926",
+        "150927",
+        "150931",
+        "150932",
+        "150957",
+        "150963",
+        "150968",
+        "163013",
+        "163016",
+        "163022",
+        "163925"
+      ]
+    },
+    {
+      "source_route_id": "3343",
+      "source_code": "PTN",
+      "company_id": "99",
+      "gtfs_route_id": null,
+      "scope": "retired_exclude",
+      "detail_rows": 156,
+      "station_occurrences": 14,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 12,
+      "canonical_stop_occurrences_in_metro": 12,
+      "canonical_stop_occurrences_in_combined": 12,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 0,
+      "pattern_matches": [],
+      "source_location_ids_not_in_metro": [
+        "151149",
+        "151151"
+      ]
+    },
+    {
+      "source_route_id": "3345",
+      "source_code": "P08",
+      "company_id": "99",
+      "gtfs_route_id": "P8",
+      "scope": "active_static",
+      "detail_rows": 1722,
+      "station_occurrences": 125,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 121,
+      "canonical_stop_occurrences_in_metro": 122,
+      "canonical_stop_occurrences_in_combined": 122,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 1,
+      "pattern_matches": [
+        {
+          "gtfs_stop_count": 124,
+          "lcs": 121,
+          "gtfs_missing_from_source": []
+        }
+      ],
+      "source_location_ids_not_in_metro": [
+        "150841",
+        "150850",
+        "150857"
+      ]
+    },
+    {
+      "source_route_id": "3346",
+      "source_code": "P14",
+      "company_id": "99",
+      "gtfs_route_id": "P14",
+      "scope": "active_static",
+      "detail_rows": 1172,
+      "station_occurrences": 109,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 109,
+      "canonical_stop_occurrences_in_metro": 109,
+      "canonical_stop_occurrences_in_combined": 109,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 1,
+      "pattern_matches": [
+        {
+          "gtfs_stop_count": 105,
+          "lcs": 105,
+          "gtfs_missing_from_source": []
+        }
+      ],
+      "source_location_ids_not_in_metro": []
+    },
+    {
+      "source_route_id": "3350",
+      "source_code": "RD27",
+      "company_id": "99",
+      "gtfs_route_id": "RD27",
+      "scope": "active_static",
+      "detail_rows": 1047,
+      "station_occurrences": 94,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 81,
+      "canonical_stop_occurrences_in_metro": 81,
+      "canonical_stop_occurrences_in_combined": 81,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 1,
+      "pattern_matches": [
+        {
+          "gtfs_stop_count": 93,
+          "lcs": 80,
+          "gtfs_missing_from_source": [
+            "150798",
+            "150801",
+            "150804",
+            "150808",
+            "150810",
+            "150811",
+            "150817",
+            "150864",
+            "150871",
+            "150872",
+            "150911",
+            "151003"
+          ]
+        }
+      ],
+      "source_location_ids_not_in_metro": [
+        "150795",
+        "150914",
+        "150917",
+        "150920",
+        "150924",
+        "150926",
+        "150927",
+        "150948",
+        "150957",
+        "150963",
+        "150964",
+        "150973",
+        "151149"
+      ]
+    },
+    {
+      "source_route_id": "3351",
+      "source_code": "P1",
+      "company_id": "99",
+      "gtfs_route_id": "P1",
+      "scope": "active_static",
+      "detail_rows": 513,
+      "station_occurrences": 58,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 57,
+      "canonical_stop_occurrences_in_metro": 57,
+      "canonical_stop_occurrences_in_combined": 57,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 1,
+      "pattern_matches": [
+        {
+          "gtfs_stop_count": 57,
+          "lcs": 56,
+          "gtfs_missing_from_source": []
+        }
+      ],
+      "source_location_ids_not_in_metro": [
+        "171305"
+      ]
+    },
+    {
+      "source_route_id": "3352",
+      "source_code": "P2",
+      "company_id": "99",
+      "gtfs_route_id": "P2",
+      "scope": "active_static",
+      "detail_rows": 633,
+      "station_occurrences": 73,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 73,
+      "canonical_stop_occurrences_in_metro": 73,
+      "canonical_stop_occurrences_in_combined": 73,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 1,
+      "pattern_matches": [
+        {
+          "gtfs_stop_count": 69,
+          "lcs": 69,
+          "gtfs_missing_from_source": []
+        }
+      ],
+      "source_location_ids_not_in_metro": []
+    },
+    {
+      "source_route_id": "3353",
+      "source_code": "P3",
+      "company_id": "99",
+      "gtfs_route_id": "P3",
+      "scope": "active_static",
+      "detail_rows": 658,
+      "station_occurrences": 65,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 65,
+      "canonical_stop_occurrences_in_metro": 65,
+      "canonical_stop_occurrences_in_combined": 65,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 1,
+      "pattern_matches": [
+        {
+          "gtfs_stop_count": 64,
+          "lcs": 64,
+          "gtfs_missing_from_source": []
+        }
+      ],
+      "source_location_ids_not_in_metro": []
+    },
+    {
+      "source_route_id": "3354",
+      "source_code": "P10",
+      "company_id": "99",
+      "gtfs_route_id": "P10",
+      "scope": "active_static",
+      "detail_rows": 1250,
+      "station_occurrences": 128,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 127,
+      "canonical_stop_occurrences_in_metro": 127,
+      "canonical_stop_occurrences_in_combined": 127,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 1,
+      "pattern_matches": [
+        {
+          "gtfs_stop_count": 121,
+          "lcs": 120,
+          "gtfs_missing_from_source": []
+        }
+      ],
+      "source_location_ids_not_in_metro": [
+        "174699"
+      ]
+    },
+    {
+      "source_route_id": "3355",
+      "source_code": "P18",
+      "company_id": "99",
+      "gtfs_route_id": "P18",
+      "scope": "active_static",
+      "detail_rows": 386,
+      "station_occurrences": 35,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 35,
+      "canonical_stop_occurrences_in_metro": 35,
+      "canonical_stop_occurrences_in_combined": 35,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 1,
+      "pattern_matches": [
+        {
+          "gtfs_stop_count": 30,
+          "lcs": 30,
+          "gtfs_missing_from_source": []
+        }
+      ],
+      "source_location_ids_not_in_metro": []
+    },
+    {
+      "source_route_id": "3356",
+      "source_code": "AN3",
+      "company_id": "99",
+      "gtfs_route_id": "AN3",
+      "scope": "active_static",
+      "detail_rows": 421,
+      "station_occurrences": 16,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 16,
+      "canonical_stop_occurrences_in_metro": 16,
+      "canonical_stop_occurrences_in_combined": 16,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 1,
+      "pattern_matches": [
+        {
+          "gtfs_stop_count": 15,
+          "lcs": 15,
+          "gtfs_missing_from_source": []
+        }
+      ],
+      "source_location_ids_not_in_metro": []
+    },
+    {
+      "source_route_id": "3357",
+      "source_code": "P19",
+      "company_id": "99",
+      "gtfs_route_id": "P19",
+      "scope": "active_static",
+      "detail_rows": 942,
+      "station_occurrences": 67,
+      "schedule_rows": 0,
+      "novelty_rows": 0,
+      "dispatch_rows": 0,
+      "exact_stop_occurrences_in_metro": 66,
+      "canonical_stop_occurrences_in_metro": 66,
+      "canonical_stop_occurrences_in_combined": 66,
+      "canonical_stop_occurrences_in_tpc": 0,
+      "distinct_trip_patterns": 1,
+      "pattern_matches": [
+        {
+          "gtfs_stop_count": 64,
+          "lcs": 63,
+          "gtfs_missing_from_source": []
+        }
+      ],
+      "source_location_ids_not_in_metro": [
+        "150948"
+      ]
+    }
+  ]
+}
